@@ -1,0 +1,25 @@
+# Core ML & Data
+numpy
+pandas
+scikit-learn
+imbalanced-learn
+ 
+# Gradient Boosting
+catboost
+xgboost
+ 
+# Deep Learning
+tensorflow
+ 
+# Explainability
+shap
+grad-cam
+ 
+# Visualization
+matplotlib
+seaborn
+ 
+# Utilities
+tqdm
+wfdb
+awscli
